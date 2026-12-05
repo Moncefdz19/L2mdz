@@ -1,0 +1,2034 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="dark scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L2M — Tactical Monochrome Streetwear</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Cairo', 'sans-serif'],
+            display: ['Space Grotesk', 'Cairo', 'sans-serif'],
+          },
+          colors: {
+            obsidian: '#050507',
+            carbon: '#0b0c0f',
+            graphite: '#14161c',
+            ash: '#8e939e',
+            silver: '#d4d7de',
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body {
+      background-color: #050507;
+      color: #f3f4f6;
+      background-image:
+        radial-gradient(circle at 15% 10%, rgba(255, 255, 255, 0.05) 0%, transparent 40%),
+        radial-gradient(circle at 85% 90%, rgba(161, 161, 170, 0.05) 0%, transparent 45%);
+      overflow-x: hidden;
+    }
+    .chrome-title {
+      background: linear-gradient(180deg, #ffffff 0%, #d4d4d8 52%, #71717a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .panel-glass {
+      background: linear-gradient(155deg, rgba(20, 22, 28, 0.88), rgba(9, 10, 13, 0.96));
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+    .spec-card {
+      background: linear-gradient(165deg, rgba(24, 26, 33, 0.82), rgba(10, 11, 14, 0.96));
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      transition: transform 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .spec-card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(255, 255, 255, 0.26);
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.75);
+    }
+    .grid-mesh {
+      background-size: 42px 42px;
+      background-image:
+        linear-gradient(to right, rgba(255, 255, 255, 0.025) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+    }
+    ::-webkit-scrollbar { width: 7px; height: 7px; }
+    ::-webkit-scrollbar-track { background: #050507; }
+    ::-webkit-scrollbar-thumb { background: #27272a; border-radius: 999px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3f3f46; }
+  </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black">
+
+  <!-- TOP BAR -->
+  <div class="w-full bg-zinc-950 border-b border-white/10 py-2 px-4 text-center text-xs sm:text-sm font-semibold text-zinc-300 tracking-wide">
+    <span id="uiTopBanner">توصيل مجاني داخل بلدية سطيف • الدفع عند الاستلام (COD) عبر 58 ولاية</span>
+  </div>
+
+  <!-- HEADER -->
+  <header class="sticky top-0 z-40 panel-glass border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <a href="#" class="flex items-center gap-3">
+        <!-- Sharp Metallic L2M Emblem -->
+        <div class="w-11 h-11 rounded-xl bg-gradient-to-b from-zinc-800 to-zinc-950 border border-white/20 flex items-center justify-center shadow-lg">
+          <svg viewBox="0 0 120 48" class="w-9 h-auto" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="l2mChrome" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#ffffff" />
+                <stop offset="50%" stop-color="#a1a1aa" />
+                <stop offset="100%" stop-color="#e4e4e7" />
+              </linearGradient>
+            </defs>
+            <text x="60" y="34" fill="url(#l2mChrome)" font-family="Space Grotesk, sans-serif" font-weight="800" font-size="30" letter-spacing="2" text-anchor="middle">L2M</text>
+          </svg>
+        </div>
+        <div>
+          <span class="font-display font-bold text-xl tracking-[0.22em] text-white block leading-none">L2M</span>
+          <span class="text-[10px] text-zinc-400 tracking-[0.25em] uppercase block mt-1">MONOCHROME ATELIER</span>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-zinc-300">
+        <a href="#specs" class="hover:text-white transition">مواصفات الخياطة</a>
+        <a href="#sizing" class="hover:text-white transition">المقاسات</a>
+        <a href="#checkout" class="hover:text-white transition">اطلب الآن</a>
+      </nav>
+
+      <a href="#checkout" class="px-5 py-2.5 rounded-xl bg-gradient-to-b from-white to-zinc-300 text-black font-black text-xs sm:text-sm hover:opacity-90 transition shadow-lg">
+        اطلب الآن
+      </a>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="relative grid-mesh pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+        <!-- Product Gallery Showcase -->
+        <div class="lg:col-span-6 order-1 lg:order-2 space-y-3.5">
+          <div class="panel-glass rounded-3xl p-3 sm:p-4 shadow-2xl relative overflow-hidden">
+            <div class="relative aspect-[4/5] rounded-2xl overflow-hidden bg-zinc-950 border border-white/10 flex items-center justify-center">
+              <img
+                id="uiMainImage"
+                src="./hoodie1.jfif"
+                alt="L2M Black & Grey Hoodie"
+                class="w-full h-full object-cover object-center transition duration-500"
+                onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 750%22><rect width=%22600%22 height=%22750%22 fill=%22%23090a0d%22/><rect x=%2230%22 y=%2230%22 width=%22540%22 height=%22690%22 fill=%22none%22 stroke=%22%233f3f46%22 stroke-width=%221.5%22/><text x=%2250%25%22 y=%2247%25%22 fill=%22%23e4e4e7%22 font-family=%22sans-serif%22 font-size=%2246%22 font-weight=%22bold%22 letter-spacing=%226%22 text-anchor=%22middle%22>L2M</text><text x=%2250%25%22 y=%2253%25%22 fill=%22%2371717a%22 font-family=%22sans-serif%22 font-size=%2216%22 text-anchor=%22middle%22>ضع صورة hoodie1.jfif في المستودع أو اخترها من لوحة التحكم</text></svg>';"
+              />
+              <div class="absolute top-4 right-4 px-3.5 py-1.5 rounded-full bg-black/80 backdrop-blur-md border border-white/15 text-[11px] font-bold text-zinc-200 tracking-wider">
+                EXTRA OVERSIZED • MOLTON
+              </div>
+              <div class="absolute bottom-4 left-4 right-4 px-4 py-3 rounded-2xl bg-black/80 backdrop-blur-md border border-white/10 flex items-center justify-between text-xs text-zinc-300">
+                <span>كاغول منفصل + قفازات بزر تثبيت</span>
+                <span class="text-white font-display font-bold">L2M • SÉTIF</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Thumbnail Strip -->
+          <div id="uiGalleryThumbs" class="grid grid-cols-4 gap-2.5"></div>
+        </div>
+
+        <!-- Product Details & Quick Actions -->
+        <div class="lg:col-span-6 order-2 lg:order-1 space-y-6 text-right">
+          <div class="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-zinc-300">
+            <span class="w-2 h-2 rounded-full bg-zinc-200 animate-pulse"></span>
+            <span>متوفر للطلب المباشر — الدفع عند الاستلام (COD)</span>
+          </div>
+
+          <h1 id="uiHeroTitle" class="text-3xl sm:text-5xl lg:text-6xl font-black leading-tight chrome-title">
+            هودي L2M التكتيكي بقصّة Extra Oversized
+          </h1>
+
+          <p id="uiHeroSubtitle" class="text-base sm:text-lg text-zinc-300 leading-relaxed max-w-2xl">
+            مصنوع من قماش المولتون الأسود الثقيل مع شعار L2M المعدني في منتصف الصدر فقط، كاغول (قناع رقبة ووجه) منفصل تماماً عن الهودي، وقفازات قابلة للنزع والارتداء بزر تثبيت.
+          </p>
+
+          <!-- Pricing Card -->
+          <div class="panel-glass rounded-2xl p-5 flex flex-wrap items-center justify-between gap-4">
+            <div>
+              <span class="text-xs text-zinc-400 block mb-1">السعر الرسمي</span>
+              <div class="flex items-baseline gap-3">
+                <span id="uiHeroPrice" class="text-3xl sm:text-4xl font-black text-white font-display">4,900 دج</span>
+                <span id="uiHeroOldPrice" class="text-base text-zinc-500 line-through font-display">5,800 دج</span>
+              </div>
+            </div>
+            <div class="text-left sm:text-right">
+              <span class="inline-block px-3 py-1 rounded-lg bg-white/10 border border-white/20 text-white text-xs font-bold">
+                توصيل مجاني داخل بلدية سطيف
+              </span>
+              <span class="block text-xs text-zinc-400 mt-1.5">توصيل سريع عبر 58 ولاية</span>
+            </div>
+          </div>
+
+          <!-- Action Buttons -->
+          <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+            <a href="#checkout" class="flex-1 py-4 px-6 rounded-2xl bg-gradient-to-b from-white to-zinc-300 text-black font-black text-center text-base hover:opacity-90 transition shadow-xl">
+              اطلب الهودي الآن
+            </a>
+            <a href="#specs" class="py-4 px-6 rounded-2xl panel-glass text-zinc-200 font-bold text-center text-base hover:bg-white/10 transition">
+              تفاصيل الخياطة
+            </a>
+          </div>
+
+          <!-- Key Guarantees -->
+          <div class="grid grid-cols-3 gap-3 pt-4 border-t border-white/10 text-center sm:text-right">
+            <div>
+              <span class="text-white font-bold text-sm block">كاغول منفصل</span>
+              <span class="text-xs text-zinc-400">قطعة مستقلة عن الهودي</span>
+            </div>
+            <div>
+              <span class="text-white font-bold text-sm block">قفازات قابلة للنزع</span>
+              <span class="text-xs text-zinc-400">مثبتة بزر داخل الجيب</span>
+            </div>
+            <div>
+              <span class="text-white font-bold text-sm block">الدفع عند الاستلام</span>
+              <span class="text-xs text-zinc-400">فحص القطعة قبل الدفع</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- TAILORING & SPECIFICATIONS SECTION -->
+  <section id="specs" class="py-16 sm:py-24 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="max-w-3xl mb-12">
+        <span class="font-display text-xs font-bold tracking-[0.25em] text-zinc-400 uppercase block mb-2">
+          CONSTRUCTION & TAILORING
+        </span>
+        <h2 id="uiSpecsTitle" class="text-2xl sm:text-4xl font-black text-white">
+          مواصفات التفصيل والخياطة
+        </h2>
+        <p class="text-zinc-400 text-sm sm:text-base mt-2.5">
+          هوية سوداء ورمادية صافية تركز على جودة المولتون ودقة القصّ والملحقات الوظيفية بدون أي تطريز أو رسومات إضافية.
+        </p>
+      </div>
+
+      <div id="uiSpecsGrid" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <!-- Rendered dynamically -->
+      </div>
+    </div>
+  </section>
+
+  <!-- SIZING & COD CHECKOUT SECTION -->
+  <section id="checkout" class="py-16 sm:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+
+        <!-- Left: Size Chart & Setif Rule -->
+        <div id="sizing" class="lg:col-span-5 space-y-6">
+          <div class="panel-glass rounded-3xl p-6 sm:p-8 space-y-5">
+            <div class="flex items-center justify-between">
+              <h3 class="text-xl font-black text-white">دليل المقاسات (Extra Oversized)</h3>
+              <span class="text-xs font-display px-2.5 py-1 rounded-md bg-white/10 text-zinc-300">CM</span>
+            </div>
+            <p class="text-xs sm:text-sm text-zinc-400">
+              القصّة فضفاضة ومصممة بأكتاف منسدلة مريحة.
+            </p>
+            <div class="overflow-x-auto">
+              <table class="w-full text-sm text-right border-collapse">
+                <thead>
+                  <tr class="border-b border-white/10 text-zinc-400 text-xs">
+                    <th class="py-2.5">المقاس</th>
+                    <th class="py-2.5">عرض الصدر</th>
+                    <th class="py-2.5">الطول</th>
+                    <th class="py-2.5">الوزن المقترح</th>
+                  </tr>
+                </thead>
+                <tbody class="divide-y divide-white/5 text-zinc-200 font-display text-xs sm:text-sm">
+                  <tr><td class="py-3 font-bold text-white">S</td><td class="py-3">60 cm</td><td class="py-3">69 cm</td><td class="py-3 font-sans text-zinc-400">50 - 65 كغ</td></tr>
+                  <tr><td class="py-3 font-bold text-white">M</td><td class="py-3">63 cm</td><td class="py-3">72 cm</td><td class="py-3 font-sans text-zinc-400">65 - 78 كغ</td></tr>
+                  <tr><td class="py-3 font-bold text-white">L</td><td class="py-3">66 cm</td><td class="py-3">75 cm</td><td class="py-3 font-sans text-zinc-400">78 - 90 كغ</td></tr>
+                  <tr><td class="py-3 font-bold text-white">XL</td><td class="py-3">69 cm</td><td class="py-3">78 cm</td><td class="py-3 font-sans text-zinc-400">90 - 105 كغ</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="panel-glass rounded-3xl p-6 border border-white/15">
+            <h4 class="font-bold text-white text-base">توصيل مجاني داخل بلدية سطيف</h4>
+            <p class="text-xs sm:text-sm text-zinc-300 mt-1.5 leading-relaxed">
+              عند اختيار <strong class="text-white">19 - سطيف</strong> ثم اختيار <strong class="text-white">بلدية سطيف</strong>، يُحتسب سعر التوصيل <strong class="text-white">0 دج (مجاني)</strong> تلقائياً.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: COD Order Form -->
+        <div class="lg:col-span-7">
+          <div class="panel-glass rounded-3xl p-6 sm:p-10 shadow-2xl">
+            <div class="mb-7">
+              <span class="text-xs font-display font-bold tracking-[0.22em] text-zinc-400 uppercase block mb-1">CASH ON DELIVERY (COD)</span>
+              <h3 class="text-2xl sm:text-3xl font-black text-white">استمارة الطلب المباشر</h3>
+              <p class="text-sm text-zinc-400 mt-1">اختر المقاس والولاية والبلدية، ثم اضغط على «اطلب الآن» لمراجعة وتأكيد طلبيتك.</p>
+            </div>
+
+            <form id="codOrderForm" onsubmit="openOrderConfirmationModal(event)" class="space-y-5">
+              <!-- Size -->
+              <div>
+                <label class="block text-sm font-bold text-zinc-200 mb-2">المقاس *</label>
+                <div class="grid grid-cols-4 gap-3">
+                  <button type="button" onclick="selectSize('S')" data-size="S" class="size-btn py-3 rounded-xl border border-white/15 bg-white/5 text-white font-display font-bold hover:border-white transition">S</button>
+                  <button type="button" onclick="selectSize('M')" data-size="M" class="size-btn py-3 rounded-xl border border-white bg-white text-black font-display font-bold transition">M</button>
+                  <button type="button" onclick="selectSize('L')" data-size="L" class="size-btn py-3 rounded-xl border border-white/15 bg-white/5 text-white font-display font-bold hover:border-white transition">L</button>
+                  <button type="button" onclick="selectSize('XL')" data-size="XL" class="size-btn py-3 rounded-xl border border-white/15 bg-white/5 text-white font-display font-bold hover:border-white transition">XL</button>
+                </div>
+                <input type="hidden" id="orderSize" value="M" required />
+              </div>
+
+              <!-- Name & Phone -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="orderName" class="block text-sm font-bold text-zinc-200 mb-1.5">الاسم الكامل *</label>
+                  <input type="text" id="orderName" required placeholder="الاسم واللقب" class="w-full px-4 py-3.5 rounded-xl bg-black/70 border border-white/15 text-white placeholder-zinc-500 focus:outline-none focus:border-white transition" />
+                </div>
+                <div>
+                  <label for="orderPhone" class="block text-sm font-bold text-zinc-200 mb-1.5">رقم الهاتف *</label>
+                  <input type="tel" id="orderPhone" required placeholder="05 / 06 / 07 ..." pattern="[0-9+\s]{9,15}" class="w-full px-4 py-3.5 rounded-xl bg-black/70 border border-white/15 text-white placeholder-zinc-500 focus:outline-none focus:border-white transition text-left" dir="ltr" />
+                </div>
+              </div>
+
+              <!-- Wilaya (58) & Commune -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="orderWilaya" class="block text-sm font-bold text-zinc-200 mb-1.5">الولاية (58 ولاية) *</label>
+                  <select id="orderWilaya" onchange="onWilayaChanged()" required class="w-full px-4 py-3.5 rounded-xl bg-zinc-950 border border-white/15 text-white focus:outline-none focus:border-white transition"></select>
+                </div>
+                <div>
+                  <label for="orderCommuneSelect" class="block text-sm font-bold text-zinc-200 mb-1.5">البلدية *</label>
+                  <select id="orderCommuneSelect" onchange="onCommuneSelectChanged()" required class="w-full px-4 py-3.5 rounded-xl bg-zinc-950 border border-white/15 text-white focus:outline-none focus:border-white transition"></select>
+                  <input type="text" id="orderCustomCommune" oninput="recalculateSummary()" placeholder="اكتب اسم البلدية هنا..." class="hidden mt-2 w-full px-4 py-3 rounded-xl bg-black/70 border border-white/15 text-white placeholder-zinc-500 focus:outline-none focus:border-white transition" />
+                </div>
+              </div>
+
+              <!-- Setif Free Badge -->
+              <div id="setifFreeNotice" class="hidden p-3.5 rounded-xl bg-white/10 border border-white/25 text-white text-xs sm:text-sm font-bold">
+                ✓ التوصيل مجاني (0 دج) داخل بلدية سطيف!
+              </div>
+
+              <!-- Delivery Type & Quantity -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-sm font-bold text-zinc-200 mb-1.5">نوع التوصيل *</label>
+                  <div class="grid grid-cols-2 gap-2.5">
+                    <button type="button" onclick="selectDeliveryMode('home')" id="btnModeHome" class="py-3 px-3 rounded-xl border border-white bg-white text-black font-bold text-xs sm:text-sm transition">
+                      للمنزل
+                    </button>
+                    <button type="button" onclick="selectDeliveryMode('desk')" id="btnModeDesk" class="py-3 px-3 rounded-xl border border-white/15 bg-white/5 text-white font-bold text-xs sm:text-sm hover:border-white transition">
+                      للمكتب (Stop Desk)
+                    </button>
+                  </div>
+                  <input type="hidden" id="orderDeliveryMode" value="home" />
+                </div>
+
+                <div>
+                  <label class="block text-sm font-bold text-zinc-200 mb-1.5">الكمية</label>
+                  <div class="flex items-center rounded-xl bg-black/70 border border-white/15 overflow-hidden">
+                    <button type="button" onclick="adjustQty(-1)" class="w-12 py-3 text-lg font-bold text-zinc-300 hover:bg-white/10 transition">-</button>
+                    <input type="number" id="orderQty" value="1" min="1" max="10" readonly class="w-full text-center bg-transparent font-display font-bold text-white focus:outline-none" />
+                    <button type="button" onclick="adjustQty(1)" class="w-12 py-3 text-lg font-bold text-zinc-300 hover:bg-white/10 transition">+</button>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Summary -->
+              <div class="rounded-2xl bg-black/80 border border-white/10 p-5 space-y-3 text-sm">
+                <div class="flex justify-between text-zinc-300">
+                  <span>المنتج (<span id="sumQty">1</span> × <span id="sumUnit">4,900 دج</span>)</span>
+                  <span id="sumSubtotal" class="font-display font-bold text-white">4,900 دج</span>
+                </div>
+                <div class="flex justify-between text-zinc-300">
+                  <span>التوصيل (<span id="sumModeLabel">للمنزل</span>)</span>
+                  <span id="sumShipping" class="font-display font-bold text-white">مجاني (0 دج)</span>
+                </div>
+                <div class="border-t border-white/10 pt-3 flex justify-between items-center text-base sm:text-lg font-black">
+                  <span class="text-white">المبلغ الإجمالي عند الاستلام</span>
+                  <span id="sumTotal" class="font-display text-2xl text-white">4,900 دج</span>
+                </div>
+              </div>
+
+              <!-- Submit to Confirmation Step -->
+              <button type="submit" id="btnProceedConfirm" class="w-full py-4 rounded-2xl bg-gradient-to-b from-white to-zinc-300 text-black font-black text-base sm:text-lg hover:opacity-90 transition shadow-xl">
+                اطلب الآن
+              </button>
+
+              <div id="orderStatusBanner" class="hidden rounded-2xl p-4 text-sm font-bold text-center"></div>
+            </form>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER (With Hidden 5-Click Secret Trigger on l2m2026) -->
+  <footer class="border-t border-white/10 py-10 bg-black">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-zinc-500">
+      <div class="flex items-center gap-2.5">
+        <span class="font-display font-bold text-zinc-200 tracking-[0.22em]">L2M</span>
+        <span>• جميع الحقوق محفوظة © 2026</span>
+      </div>
+      <div class="flex items-center gap-3">
+        <span>الشحن من ولاية سطيف — الجزائر</span>
+        <span id="secretAdminTrigger" onclick="handleSecretTriggerClick()" class="select-none text-zinc-800 hover:text-zinc-700 text-[11px] font-display tracking-wider cursor-default">l2m2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ORDER DOUBLE-CONFIRMATION MODAL -->
+  <div id="orderConfirmModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md items-center justify-center p-4">
+    <div class="panel-glass rounded-3xl max-w-lg w-full p-6 sm:p-8 space-y-5 border border-white/20 shadow-2xl">
+      <div class="flex items-center justify-between border-b border-white/10 pb-3">
+        <h3 class="text-xl font-black text-white">تأكيد نهائي للطلبية</h3>
+        <button type="button" onclick="closeOrderConfirmModal()" class="text-zinc-400 hover:text-white text-2xl leading-none">&times;</button>
+      </div>
+      <p class="text-xs sm:text-sm text-zinc-300">
+        يرجى مراجعة معلوماتك والتأكد منها قبل الإرسال النهائي:
+      </p>
+      <div id="confirmDetailsBox" class="rounded-2xl bg-black/75 border border-white/10 p-4 space-y-2 text-xs sm:text-sm text-zinc-200">
+        <!-- Populated dynamically -->
+      </div>
+      <div class="flex flex-col sm:flex-row gap-3 pt-1">
+        <button type="button" id="btnFinalSendOrder" onclick="finalizeAndSendOrder()" class="flex-1 py-3.5 rounded-xl bg-white text-black font-black text-sm sm:text-base hover:bg-zinc-200 transition">
+          نعم، تأكيد وإرسال الطلب
+        </button>
+        <button type="button" onclick="closeOrderConfirmModal()" class="px-5 py-3.5 rounded-xl bg-white/10 text-zinc-300 font-bold text-sm hover:bg-white/15 transition">
+          تعديل البيانات
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIDDEN ADMIN PIN GATE MODAL -->
+  <div id="adminGateModal" class="hidden fixed inset-0 z-50 bg-black/85 backdrop-blur-md items-center justify-center p-4">
+    <div class="panel-glass rounded-3xl max-w-md w-full p-6 sm:p-8 space-y-5 border border-white/20 shadow-2xl">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xl font-black text-white">دخول لوحة تحكم L2M</h3>
+        <button type="button" onclick="closeAdminGate()" class="text-zinc-400 hover:text-white text-2xl leading-none">&times;</button>
+      </div>
+      <p class="text-xs sm:text-sm text-zinc-400">
+        أدخل الرمز السري للوصول إلى إعدادات الصور، المواصفات، أسعار التوصيل، وربط Google Sheets و Zadar Express.
+      </p>
+      <div>
+        <input type="password" id="adminPinInput" onkeydown="if(event.key==='Enter') verifyAdminPin()" placeholder="أدخل الرمز السري..." class="w-full px-4 py-3.5 rounded-xl bg-black/80 border border-white/15 text-white text-center font-display tracking-widest focus:outline-none focus:border-white" />
+        <p id="adminPinError" class="hidden text-xs text-red-400 font-bold mt-2 text-center">الرمز السري غير صحيح.</p>
+      </div>
+      <div class="flex gap-3">
+        <button type="button" onclick="verifyAdminPin()" class="flex-1 py-3 rounded-xl bg-white text-black font-black hover:bg-zinc-200 transition">دخول</button>
+        <button type="button" onclick="closeAdminGate()" class="px-5 py-3 rounded-xl bg-white/10 text-zinc-300 font-bold hover:bg-white/15 transition">إغلاق</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HIDDEN ADMIN DASHBOARD MODAL -->
+  <div id="adminDashboardModal" class="hidden fixed inset-0 z-50 bg-black/90 backdrop-blur-lg items-center justify-center p-3 sm:p-6">
+    <div class="panel-glass rounded-3xl max-w-5xl w-full max-h-[92vh] flex flex-col border border-white/20 shadow-2xl overflow-hidden">
+
+      <!-- Header -->
+      <div class="px-6 py-4 border-b border-white/10 flex items-center justify-between bg-zinc-950">
+        <div>
+          <h3 class="text-lg sm:text-xl font-black text-white">لوحة تحكم L2M المتكاملة</h3>
+          <p class="text-xs text-zinc-400">تحكم في الصور من هاتفك، مواصفات الهودي، التوصيل، Google Sheets & Zadar، ونسخ ملف index.html</p>
+        </div>
+        <button type="button" onclick="closeAdminDashboard()" class="w-9 h-9 rounded-xl bg-white/10 hover:bg-white/20 text-white flex items-center justify-center text-xl">&times;</button>
+      </div>
+
+      <!-- Tabs -->
+      <div class="px-6 pt-3 border-b border-white/10 flex gap-2 overflow-x-auto bg-zinc-950/70 text-xs sm:text-sm font-bold">
+        <button type="button" onclick="switchAdminTab('images')" id="tabBtn-images" class="adm-tab px-4 py-2.5 rounded-t-xl bg-white text-black">1. الصور والأسعار</button>
+        <button type="button" onclick="switchAdminTab('specs')" id="tabBtn-specs" class="adm-tab px-4 py-2.5 rounded-t-xl text-zinc-400 hover:text-white">2. مواصفات الهودي</button>
+        <button type="button" onclick="switchAdminTab('shipping')" id="tabBtn-shipping" class="adm-tab px-4 py-2.5 rounded-t-xl text-zinc-400 hover:text-white">3. التوصيل (58 ولاية)</button>
+        <button type="button" onclick="switchAdminTab('integrations')" id="tabBtn-integrations" class="adm-tab px-4 py-2.5 rounded-t-xl text-zinc-400 hover:text-white">4. Google Sheets & Zadar</button>
+        <button type="button" onclick="switchAdminTab('security')" id="tabBtn-security" class="adm-tab px-4 py-2.5 rounded-t-xl text-zinc-400 hover:text-white">5. الرمز السري</button>
+      </div>
+
+      <!-- Body -->
+      <div class="p-6 overflow-y-auto space-y-6 flex-1 text-sm">
+
+        <!-- TAB 1: IMAGES & PRICING -->
+        <div id="tabPanel-images" class="adm-panel space-y-5">
+          <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-4">
+            <h4 class="font-bold text-white">الصورة الرئيسية وصور المعرض (من الهاتف أو رابط GitHub)</h4>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-xs text-zinc-400 mb-1">مسار الصورة في المستودع أو رابطها</label>
+                <input type="text" id="admMainImgUrl" dir="ltr" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+              </div>
+              <div>
+                <label class="block text-xs text-zinc-400 mb-1">اختر صورة مباشرة من هاتفك / جهازك (اختياري)</label>
+                <input type="file" accept="image/*" onchange="handleMobilePhotoUpload(event, 'admMainImgUrl')" class="w-full px-3 py-2 rounded-xl bg-zinc-950 border border-white/15 text-zinc-300 text-xs" />
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-2 border-t border-white/10">
+              <div class="space-y-1.5">
+                <label class="block text-xs text-zinc-400">صورة إضافية 1 (رابط أو من الهاتف)</label>
+                <input type="text" id="admGal0" dir="ltr" placeholder="./hoodie1.jfif" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+                <input type="file" accept="image/*" onchange="handleMobilePhotoUpload(event, 'admGal0')" class="w-full text-[11px] text-zinc-400" />
+              </div>
+              <div class="space-y-1.5">
+                <label class="block text-xs text-zinc-400">صورة إضافية 2 (رابط أو من الهاتف)</label>
+                <input type="text" id="admGal1" dir="ltr" placeholder="اختياري" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+                <input type="file" accept="image/*" onchange="handleMobilePhotoUpload(event, 'admGal1')" class="w-full text-[11px] text-zinc-400" />
+              </div>
+              <div class="space-y-1.5">
+                <label class="block text-xs text-zinc-400">صورة إضافية 3 (رابط أو من الهاتف)</label>
+                <input type="text" id="admGal2" dir="ltr" placeholder="اختياري" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+                <input type="file" accept="image/*" onchange="handleMobilePhotoUpload(event, 'admGal2')" class="w-full text-[11px] text-zinc-400" />
+              </div>
+              <div class="space-y-1.5">
+                <label class="block text-xs text-zinc-400">صورة إضافية 4 (رابط أو من الهاتف)</label>
+                <input type="text" id="admGal3" dir="ltr" placeholder="اختياري" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+                <input type="file" accept="image/*" onchange="handleMobilePhotoUpload(event, 'admGal3')" class="w-full text-[11px] text-zinc-400" />
+              </div>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-zinc-300 mb-1">الشريط العلوي</label>
+              <input type="text" id="admTopBanner" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-zinc-300 mb-1">العنوان الرئيسي للهودي</label>
+              <input type="text" id="admHeroTitle" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-zinc-300 mb-1">الوصف الرئيسي للهودي</label>
+            <textarea id="admHeroSubtitle" rows="2" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white"></textarea>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs font-bold text-zinc-300 mb-1">سعر الهودي (دج)</label>
+              <input type="number" id="admPrice" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white font-display" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-zinc-300 mb-1">السعر السابق المشطوب (دج)</label>
+              <input type="number" id="admOldPrice" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white font-display" />
+            </div>
+          </div>
+        </div>
+
+        <!-- TAB 2: HOODIE SPECS (4 CARDS) -->
+        <div id="tabPanel-specs" class="adm-panel hidden space-y-4">
+          <div>
+            <label class="block text-xs font-bold text-zinc-300 mb-1">عنوان قسم المواصفات</label>
+            <input type="text" id="admSpecsTitle" class="w-full px-3.5 py-2.5 rounded-xl bg-black/70 border border-white/15 text-white" />
+          </div>
+          <div id="admSpecsEditorGrid" class="grid grid-cols-1 md:grid-cols-2 gap-4"></div>
+        </div>
+
+        <!-- TAB 3: SHIPPING (58 WILAYAS) -->
+        <div id="tabPanel-shipping" class="adm-panel hidden space-y-4">
+          <div class="p-3.5 rounded-xl bg-white/5 border border-white/15 text-zinc-200 text-xs">
+            التوصيل داخل <strong>بلدية سطيف (19)</strong> مجاني دائماً (<strong>0 دج</strong>). حدد أسعار التوصيل للمنزل وللمكتب لكل ولاية أدناه:
+          </div>
+          <div class="flex flex-wrap gap-2 items-center bg-black/60 p-3 rounded-xl border border-white/10">
+            <span class="text-xs font-bold text-zinc-300">تعبئة موحدة (ما عدا سطيف):</span>
+            <input type="number" id="bulkHomePrice" placeholder="للمنزل (دج)" class="w-32 px-3 py-1.5 rounded-lg bg-zinc-950 border border-white/15 text-white text-xs" />
+            <input type="number" id="bulkDeskPrice" placeholder="للمكتب (دج)" class="w-32 px-3 py-1.5 rounded-lg bg-zinc-950 border border-white/15 text-white text-xs" />
+            <button type="button" onclick="applyBulkShippingRates()" class="px-3.5 py-1.5 rounded-lg bg-white text-black font-bold text-xs">تطبيق</button>
+          </div>
+          <div class="max-h-80 overflow-y-auto border border-white/10 rounded-2xl">
+            <table class="w-full text-xs sm:text-sm text-right">
+              <thead class="bg-zinc-900 sticky top-0 text-zinc-300">
+                <tr><th class="p-3">الولاية</th><th class="p-3">للمنزل (دج)</th><th class="p-3">للمكتب (دج)</th></tr>
+              </thead>
+              <tbody id="admWilayasTable" class="divide-y divide-white/5"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- TAB 4: GOOGLE SHEETS & ZADAR EXPRESS & WEBHOOKS -->
+        <div id="tabPanel-integrations" class="adm-panel hidden space-y-4">
+          <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-2.5">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-white">1. Google Sheets (Apps Script Web App URL)</h4>
+              <label class="inline-flex items-center gap-2 text-xs text-zinc-300 cursor-pointer">
+                <input type="checkbox" id="admEnableSheets" /> <span>تفعيل الإرسال التلقائي</span>
+              </label>
+            </div>
+            <input type="url" id="admSheetUrl" dir="ltr" placeholder="https://script.google.com/macros/s/.../exec" class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+          </div>
+
+          <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-3">
+            <div class="flex items-center justify-between">
+              <h4 class="font-bold text-white">2. Zadar Express API</h4>
+              <label class="inline-flex items-center gap-2 text-xs text-zinc-300 cursor-pointer">
+                <input type="checkbox" id="admEnableZadar" /> <span>تفعيل الربط</span>
+              </label>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+              <div>
+                <label class="block text-xs text-zinc-400 mb-1">Zadar Endpoint URL</label>
+                <input type="url" id="admZadarUrl" dir="ltr" placeholder="https://api.zadarexpress.com/v1/orders" class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+              </div>
+              <div>
+                <label class="block text-xs text-zinc-400 mb-1">Zadar API Token</label>
+                <input type="password" id="admZadarToken" dir="ltr" placeholder="أدخل التوكن..." class="w-full px-3.5 py-2 rounded-xl bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+              </div>
+            </div>
+          </div>
+
+          <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-2">
+            <h4 class="font-bold text-white">3. رابط ربط خارجي إضافي (Custom Webhook URL - اختياري)</h4>
+            <input type="url" id="admCustomWebhook" dir="ltr" placeholder="https://..." class="w-full px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-white/15 text-white text-left text-xs" />
+          </div>
+        </div>
+
+        <!-- TAB 5: SECURITY PIN -->
+        <div id="tabPanel-security" class="adm-panel hidden space-y-4">
+          <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-3">
+            <h4 class="font-bold text-white">تغيير الرمز السري للوحة التحكم (SHA-256)</h4>
+            <p class="text-xs text-zinc-400">يتم فتح هذه اللوحة بالنقر 5 مرات متتالية على كلمة <strong class="text-white">l2m2026</strong> أسفل الموقع ثم إدخال الرمز السري.</p>
+            <div class="flex flex-col sm:flex-row gap-2.5">
+              <input type="password" id="admNewPin" placeholder="أدخل الرمز السري الجديد..." class="flex-1 px-3.5 py-2.5 rounded-xl bg-zinc-950 border border-white/15 text-white" />
+              <button type="button" onclick="updateAdminSecretPin()" class="px-5 py-2.5 rounded-xl bg-white text-black font-bold text-xs">تحديث الرمز السري</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Footer Actions (Save + Download/Copy new index.html) -->
+      <div class="px-6 py-4 border-t border-white/10 bg-zinc-950 flex flex-wrap items-center justify-between gap-3">
+        <button type="button" onclick="closeAdminDashboard()" class="px-4 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-zinc-200 text-xs font-bold transition">
+          خروج
+        </button>
+        <div class="flex flex-wrap gap-2.5">
+          <button type="button" onclick="saveAndApplyDashboard()" class="px-4 py-2.5 rounded-xl bg-white text-black font-black text-xs sm:text-sm hover:bg-zinc-200 transition">
+            حفظ وتطبيق الآن
+          </button>
+          <button type="button" onclick="copyUpdatedIndexHtml()" class="px-4 py-2.5 rounded-xl bg-zinc-800 border border-white/20 text-white font-bold text-xs sm:text-sm hover:bg-zinc-700 transition">
+            نسخ كود index.html المحدّث
+          </button>
+          <button type="button" onclick="downloadUpdatedIndexHtml()" class="px-4 py-2.5 rounded-xl bg-zinc-200 text-black font-black text-xs sm:text-sm hover:bg-white transition">
+            تحميل ملف index.html الجديد
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- SITE DATA & LOGIC -->
+  <script id="l2m-embedded-config">
+    const DEFAULT_L2M_CONFIG = {
+  "adminPinSha256": "158a323a7ba44870f23d96f1516dd70aa48e9a72db4ebb026b0a89e212a208ab",
+  "topAnnouncement": "توصيل مجاني داخل بلدية سطيف • الدفع عند الاستلام (COD) عبر 58 ولاية",
+  "heroTitle": "هودي L2M التكتيكي بقصّة Extra Oversized",
+  "heroSubtitle": "مصنوع من قماش المولتون الأسود الثقيل مع شعار L2M المعدني في منتصف الصدر فقط، كاغول (قناع رقبة ووجه) منفصل تماماً عن الهودي، وقفازات قابلة للنزع والارتداء بزر تثبيت.",
+  "price": 4900,
+  "oldPrice": 5800,
+  "mainImage": "./hoodie1.jfif",
+  "galleryImages": [
+    "./hoodie1.jfif",
+    "",
+    "",
+    ""
+  ],
+  "specsTitle": "مواصفات التفصيل والخياطة",
+  "specs": [
+    {
+      "tag": "01 / كاغول منفصل",
+      "title": "قناع وجه ورقبة (كاغول) منفصل تماماً",
+      "desc": "الكاغول غير مخيط مع الهودي بل قطعة مستقلة لوحدها، مزودة بأربطة سحب ومشابك معدنية مربعة لارتدائها أو نزعها بحرية تامة."
+    },
+    {
+      "tag": "02 / قفازات بزر تثبيت",
+      "title": "قفازات قابلة للنزع داخل الجيب",
+      "desc": "قفازات شتوية عملية مثبتة بزر كبس داخل الجيب؛ ليست مدمجة بالخياطة، ويمكن نزعها من زر التثبيت ولبسها بشكل عادي."
+    },
+    {
+      "tag": "03 / هوية نقية بدون تطريز",
+      "title": "شعار L2M في منتصف الصدر فقط",
+      "desc": "تصميم أسود ورمادي معدني صافي يقتصر على شعار L2M في منتصف الصدر من الأمام فقط، بدون أي تطريز أو رسومات إضافية على الظهر."
+    },
+    {
+      "tag": "04 / جودة المولتون",
+      "title": "قماش مولتون أسود فاهي ثقيل",
+      "desc": "تفصيل محكم بخياطة أوفرلوك وكوفرستيتش تمنح الهودي هيكل Extra Oversized متوازن وثباتاً عالياً في الاستخدام اليومي."
+    }
+  ],
+  "enableSheets": true,
+  "googleSheetUrl": "",
+  "enableZadar": false,
+  "zadarEndpoint": "https://api.zadarexpress.com/v1/orders",
+  "zadarToken": "",
+  "customWebhookUrl": "",
+  "wilayas": [
+    {
+      "code": "01",
+      "name": "أدرار",
+      "home": 1500,
+      "desk": 950,
+      "communes": [
+        "أدرار",
+        "رقان",
+        "تيميمون",
+        "أولف",
+        "زاوية كنتة",
+        "فنوغيل"
+      ]
+    },
+    {
+      "code": "02",
+      "name": "الشلف",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "الشلف",
+        "تنس",
+        "بوقادير",
+        "وادي الفضة",
+        "أولاد فارس",
+        "الشطية",
+        "عين مران"
+      ]
+    },
+    {
+      "code": "03",
+      "name": "الأغواط",
+      "home": 1000,
+      "desk": 650,
+      "communes": [
+        "الأغواط",
+        "أفلو",
+        "قصر الحيران",
+        "حاسي الرمل",
+        "عين ماضي"
+      ]
+    },
+    {
+      "code": "04",
+      "name": "أم البواقي",
+      "home": 700,
+      "desk": 450,
+      "communes": [
+        "أم البواقي",
+        "عين البيضاء",
+        "عين مليلة",
+        "عين فكرون",
+        "مسكيانة",
+        "عين كرشة"
+      ]
+    },
+    {
+      "code": "05",
+      "name": "باتنة",
+      "home": 600,
+      "desk": 400,
+      "communes": [
+        "باتنة",
+        "بريكة",
+        "عين التوتة",
+        "مروانة",
+        "أريس",
+        "نقاوس",
+        "تازولت",
+        "المعذر"
+      ]
+    },
+    {
+      "code": "06",
+      "name": "بجاية",
+      "home": 600,
+      "desk": 400,
+      "communes": [
+        "بجاية",
+        "أقبو",
+        "سيدي عيش",
+        "تازمالت",
+        "القصر",
+        "أوقاس",
+        "تيشي",
+        "خراطة",
+        "أميزور"
+      ]
+    },
+    {
+      "code": "07",
+      "name": "بسكرة",
+      "home": 900,
+      "desk": 550,
+      "communes": [
+        "بسكرة",
+        "طولقة",
+        "سيدي عقبة",
+        "أورلال",
+        "القنطرة",
+        "زريبة الوادي"
+      ]
+    },
+    {
+      "code": "08",
+      "name": "بشار",
+      "home": 1200,
+      "desk": 800,
+      "communes": [
+        "بشار",
+        "القنادسة",
+        "العبادلة",
+        "تاغيت",
+        "بني ونيف"
+      ]
+    },
+    {
+      "code": "09",
+      "name": "البليدة",
+      "home": 750,
+      "desk": 450,
+      "communes": [
+        "البليدة",
+        "بوفاريك",
+        "الأربعاء",
+        "موزاية",
+        "أولاد يعيش",
+        "العفرون",
+        "بوينان",
+        "مفتاح"
+      ]
+    },
+    {
+      "code": "10",
+      "name": "البويرة",
+      "home": 650,
+      "desk": 420,
+      "communes": [
+        "البويرة",
+        "الأخضرية",
+        "سور الغزلان",
+        "امشدالة",
+        "عين بسام",
+        "بشلول"
+      ]
+    },
+    {
+      "code": "11",
+      "name": "تمنراست",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "تمنراست",
+        "أبلسة",
+        "تاظروك"
+      ]
+    },
+    {
+      "code": "12",
+      "name": "تبسة",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "تبسة",
+        "بئر العاتر",
+        "الشريعة",
+        "الونزة",
+        "العوينات",
+        "مرسط"
+      ]
+    },
+    {
+      "code": "13",
+      "name": "تلمسان",
+      "home": 850,
+      "desk": 550,
+      "communes": [
+        "تلمسان",
+        "مغنية",
+        "الغزوات",
+        "الرمشي",
+        "سبدو",
+        "منصورة",
+        "شتوان"
+      ]
+    },
+    {
+      "code": "14",
+      "name": "تيارت",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "تيارت",
+        "فرندة",
+        "السوقر",
+        "مهدية",
+        "قصر الشلالة",
+        "عين الذهب"
+      ]
+    },
+    {
+      "code": "15",
+      "name": "تيزي وزو",
+      "home": 700,
+      "desk": 450,
+      "communes": [
+        "تيزي وزو",
+        "عزازقة",
+        "ذراع بن خدة",
+        "ذراع الميزان",
+        "الأربعاء نايث إيراثن",
+        "تيقزيرت",
+        "بوغني"
+      ]
+    },
+    {
+      "code": "16",
+      "name": "الجزائر العاصمة",
+      "home": 750,
+      "desk": 450,
+      "communes": [
+        "الجزائر الوسطى",
+        "باب الزوار",
+        "حسين داي",
+        "القبة",
+        "بئر مراد رايس",
+        "الشراقة",
+        "درارية",
+        "زرالدة",
+        "الرويبة",
+        "برج الكيفان",
+        "الحراش",
+        "بوزريعة",
+        "الأبيار",
+        "دالي إبراهيم"
+      ]
+    },
+    {
+      "code": "17",
+      "name": "الجلفة",
+      "home": 950,
+      "desk": 600,
+      "communes": [
+        "الجلفة",
+        "عين وسارة",
+        "مسعد",
+        "حاسي بحبح",
+        "الشارف",
+        "دار الشيوخ"
+      ]
+    },
+    {
+      "code": "18",
+      "name": "جيجل",
+      "home": 600,
+      "desk": 400,
+      "communes": [
+        "جيجل",
+        "الطاهير",
+        "الميلية",
+        "العوانة",
+        "زيامة منصورية",
+        "سيدي معروف"
+      ]
+    },
+    {
+      "code": "19",
+      "name": "سطيف",
+      "home": 400,
+      "desk": 250,
+      "communes": [
+        "سطيف",
+        "العلمة",
+        "عين ولمان",
+        "بوقاعة",
+        "عين أرنات",
+        "عين الكبيرة",
+        "صالح باي",
+        "بني عزيز",
+        "عموشة",
+        "عين آزال",
+        "قجال",
+        "أولاد صابر",
+        "مزلوق",
+        "اوريسيا",
+        "حمام السخنة",
+        "بيضاء برج",
+        "بازر سكرة",
+        "حمام قرقور",
+        "بني ورتيلان",
+        "ماوكلان",
+        "تيزي نبشار",
+        "عين السبت",
+        "بئر العرش",
+        "التلة"
+      ]
+    },
+    {
+      "code": "20",
+      "name": "سعيدة",
+      "home": 850,
+      "desk": 550,
+      "communes": [
+        "سعيدة",
+        "عين الحجر",
+        "يوب",
+        "الحساسنة"
+      ]
+    },
+    {
+      "code": "21",
+      "name": "سكيكدة",
+      "home": 700,
+      "desk": 450,
+      "communes": [
+        "سكيكدة",
+        "عزابة",
+        "القل",
+        "الحروش",
+        "تمالوس",
+        "رمضان جمال"
+      ]
+    },
+    {
+      "code": "22",
+      "name": "سيدي بلعباس",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "سيدي بلعباس",
+        "تلاغ",
+        "سفيزف",
+        "بن باديس",
+        "رأس الماء"
+      ]
+    },
+    {
+      "code": "23",
+      "name": "عنابة",
+      "home": 750,
+      "desk": 450,
+      "communes": [
+        "عنابة",
+        "البوني",
+        "الحجار",
+        "برحال",
+        "سيدي عمار",
+        "عين الباردة"
+      ]
+    },
+    {
+      "code": "24",
+      "name": "قالمة",
+      "home": 750,
+      "desk": 450,
+      "communes": [
+        "قالمة",
+        "وادي الزناتي",
+        "بوشقوف",
+        "هيليوبوليس",
+        "حمام دباغ"
+      ]
+    },
+    {
+      "code": "25",
+      "name": "قسنطينة",
+      "home": 650,
+      "desk": 420,
+      "communes": [
+        "قسنطينة",
+        "الخروب",
+        "علي منجلي",
+        "حامة بوزيان",
+        "ديدوش مراد",
+        "زيغود يوسف",
+        "عين عبيد"
+      ]
+    },
+    {
+      "code": "26",
+      "name": "المدية",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "المدية",
+        "البرواقية",
+        "قصر البخاري",
+        "تابلاط",
+        "بني سليمان"
+      ]
+    },
+    {
+      "code": "27",
+      "name": "مستغانم",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "مستغانم",
+        "عين تادلس",
+        "سيدي علي",
+        "حاسي ماماش",
+        "بوقيراط"
+      ]
+    },
+    {
+      "code": "28",
+      "name": "المسيلة",
+      "home": 600,
+      "desk": 400,
+      "communes": [
+        "المسيلة",
+        "بوسعادة",
+        "سيدي عيسى",
+        "عين الملح",
+        "مقرة",
+        "برهوم"
+      ]
+    },
+    {
+      "code": "29",
+      "name": "معسكر",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "معسكر",
+        "سيق",
+        "المحمدية",
+        "تيغنيف",
+        "غريس"
+      ]
+    },
+    {
+      "code": "30",
+      "name": "ورقلة",
+      "home": 1100,
+      "desk": 700,
+      "communes": [
+        "ورقلة",
+        "حاسي مسعود",
+        "الرويسات",
+        "سيدي خويلد",
+        "انقوسة"
+      ]
+    },
+    {
+      "code": "31",
+      "name": "وهران",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "وهران",
+        "السانية",
+        "بئر الجير",
+        "أرزيو",
+        "عين الترك",
+        "قديل",
+        "وادي تليلات"
+      ]
+    },
+    {
+      "code": "32",
+      "name": "البيض",
+      "home": 1100,
+      "desk": 700,
+      "communes": [
+        "البيض",
+        "بوقطب",
+        "الأبيض سيدي الشيخ",
+        "بريزينة"
+      ]
+    },
+    {
+      "code": "33",
+      "name": "إليزي",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "إليزي",
+        "إن أمناس",
+        "برج عمر إدريس"
+      ]
+    },
+    {
+      "code": "34",
+      "name": "برج بوعريريج",
+      "home": 550,
+      "desk": 380,
+      "communes": [
+        "برج بوعريريج",
+        "رأس الوادي",
+        "برج الغدير",
+        "المنصورة",
+        "مجانة",
+        "بئر قاصد علي"
+      ]
+    },
+    {
+      "code": "35",
+      "name": "بومرداس",
+      "home": 750,
+      "desk": 450,
+      "communes": [
+        "بومرداس",
+        "برج منايل",
+        "بودواو",
+        "دلس",
+        "خميس الخشنة",
+        "الثنية",
+        "قورصو"
+      ]
+    },
+    {
+      "code": "36",
+      "name": "الطارف",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "الطارف",
+        "القالة",
+        "الذرعان",
+        "بن مهيدي",
+        "بوحجار"
+      ]
+    },
+    {
+      "code": "37",
+      "name": "تندوف",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "تندوف",
+        "أم العسل"
+      ]
+    },
+    {
+      "code": "38",
+      "name": "تيسمسيلت",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "تيسمسيلت",
+        "ثنية الحد",
+        "برج بونعامة",
+        "لرجام"
+      ]
+    },
+    {
+      "code": "39",
+      "name": "الوادي",
+      "home": 1050,
+      "desk": 650,
+      "communes": [
+        "الوادي",
+        "قمار",
+        "الرباح",
+        "الدبيلة",
+        "حاسي خليفة",
+        "البياضة"
+      ]
+    },
+    {
+      "code": "40",
+      "name": "خنشلة",
+      "home": 700,
+      "desk": 450,
+      "communes": [
+        "خنشلة",
+        "قايس",
+        "ششار",
+        "أولاد رشاش",
+        "بابار"
+      ]
+    },
+    {
+      "code": "41",
+      "name": "سوق أهراس",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "سوق أهراس",
+        "سدراتة",
+        "مداوروش",
+        "تاورة"
+      ]
+    },
+    {
+      "code": "42",
+      "name": "تيبازة",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "تيبازة",
+        "القليعة",
+        "شرشال",
+        "حجوط",
+        "فوكة",
+        "بواسماعيل",
+        "الدواودة"
+      ]
+    },
+    {
+      "code": "43",
+      "name": "ميلة",
+      "home": 550,
+      "desk": 380,
+      "communes": [
+        "ميلة",
+        "شلغوم العيد",
+        "فرجيوة",
+        "تاجنانت",
+        "التلاغمة",
+        "وادي العثمانية"
+      ]
+    },
+    {
+      "code": "44",
+      "name": "عين الدفلى",
+      "home": 800,
+      "desk": 500,
+      "communes": [
+        "عين الدفلى",
+        "خميس مليانة",
+        "مليانة",
+        "العطاف",
+        "جندل"
+      ]
+    },
+    {
+      "code": "45",
+      "name": "النعامة",
+      "home": 1150,
+      "desk": 750,
+      "communes": [
+        "النعامة",
+        "المشرية",
+        "عين الصفراء"
+      ]
+    },
+    {
+      "code": "46",
+      "name": "عين تموشنت",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "عين تموشنت",
+        "بني صاف",
+        "حمام بوحجر",
+        "العامرية"
+      ]
+    },
+    {
+      "code": "47",
+      "name": "غرداية",
+      "home": 1050,
+      "desk": 650,
+      "communes": [
+        "غرداية",
+        "متليلي",
+        "بريان",
+        "القرارة",
+        "بونورة"
+      ]
+    },
+    {
+      "code": "48",
+      "name": "غليزان",
+      "home": 850,
+      "desk": 520,
+      "communes": [
+        "غليزان",
+        "وادي رهيو",
+        "مازونة",
+        "زمورة",
+        "جديوية"
+      ]
+    },
+    {
+      "code": "49",
+      "name": "تيميمون",
+      "home": 1500,
+      "desk": 950,
+      "communes": [
+        "تيميمون",
+        "أوقروت",
+        "شروين"
+      ]
+    },
+    {
+      "code": "50",
+      "name": "برج باجي مختار",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "برج باجي مختار",
+        "تيمياوين"
+      ]
+    },
+    {
+      "code": "51",
+      "name": "أولاد جلال",
+      "home": 950,
+      "desk": 600,
+      "communes": [
+        "أولاد جلال",
+        "سيدي خالد",
+        "الدوسن"
+      ]
+    },
+    {
+      "code": "52",
+      "name": "بني عباس",
+      "home": 1350,
+      "desk": 850,
+      "communes": [
+        "بني عباس",
+        "كرزاز",
+        "إقلي"
+      ]
+    },
+    {
+      "code": "53",
+      "name": "عين صالح",
+      "home": 1500,
+      "desk": 950,
+      "communes": [
+        "عين صالح",
+        "فقارة الزوى",
+        "إن غار"
+      ]
+    },
+    {
+      "code": "54",
+      "name": "عين قزام",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "عين قزام",
+        "تين زواتين"
+      ]
+    },
+    {
+      "code": "55",
+      "name": "تقرت",
+      "home": 1050,
+      "desk": 650,
+      "communes": [
+        "تقرت",
+        "تماسين",
+        "المقارين",
+        "الطيبات"
+      ]
+    },
+    {
+      "code": "56",
+      "name": "جانت",
+      "home": 1600,
+      "desk": 1000,
+      "communes": [
+        "جانت",
+        "برج الحواس"
+      ]
+    },
+    {
+      "code": "57",
+      "name": "المغير",
+      "home": 1000,
+      "desk": 650,
+      "communes": [
+        "المغير",
+        "جامعة",
+        "سيدي عمران"
+      ]
+    },
+    {
+      "code": "58",
+      "name": "المنيعة",
+      "home": 1150,
+      "desk": 750,
+      "communes": [
+        "المنيعة",
+        "حاسي القارة",
+        "حاسي الفحل"
+      ]
+    }
+  ]
+};
+
+    let L2M_CONFIG = loadL2MConfig();
+    let pendingOrderPayload = null;
+    let secretTapCounter = 0;
+    let secretTapTimer = null;
+
+    function loadL2MConfig() {
+      try {
+        const raw = localStorage.getItem("L2M_STORE_CONFIG_V6");
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            ...DEFAULT_L2M_CONFIG,
+            ...parsed,
+            specs: Array.isArray(parsed.specs) && parsed.specs.length === 4 ? parsed.specs : DEFAULT_L2M_CONFIG.specs,
+            wilayas: Array.isArray(parsed.wilayas) && parsed.wilayas.length === 58 ? parsed.wilayas : DEFAULT_L2M_CONFIG.wilayas,
+            galleryImages: Array.isArray(parsed.galleryImages) ? parsed.galleryImages : DEFAULT_L2M_CONFIG.galleryImages
+          };
+        }
+      } catch (_) {}
+      return JSON.parse(JSON.stringify(DEFAULT_L2M_CONFIG));
+    }
+
+    function esc(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function fmtDZD(num) {
+      return Number(num || 0).toLocaleString("en-US") + " دج";
+    }
+
+    function renderStorefront() {
+      document.getElementById("uiTopBanner").textContent = L2M_CONFIG.topAnnouncement;
+      document.getElementById("uiHeroTitle").textContent = L2M_CONFIG.heroTitle;
+      document.getElementById("uiHeroSubtitle").textContent = L2M_CONFIG.heroSubtitle;
+      document.getElementById("uiHeroPrice").textContent = fmtDZD(L2M_CONFIG.price);
+
+      const oldPriceEl = document.getElementById("uiHeroOldPrice");
+      if (Number(L2M_CONFIG.oldPrice) > Number(L2M_CONFIG.price)) {
+        oldPriceEl.textContent = fmtDZD(L2M_CONFIG.oldPrice);
+        oldPriceEl.classList.remove("hidden");
+      } else {
+        oldPriceEl.classList.add("hidden");
+      }
+
+      const mainSrc = L2M_CONFIG.mainImage || "./hoodie1.jfif";
+      document.getElementById("uiMainImage").src = mainSrc;
+
+      // Gallery Thumbs
+      const thumbsContainer = document.getElementById("uiGalleryThumbs");
+      const allImgs = [mainSrc].concat((L2M_CONFIG.galleryImages || []).filter(Boolean));
+      const uniqueImgs = Array.from(new Set(allImgs));
+      if (uniqueImgs.length > 1) {
+        thumbsContainer.innerHTML = uniqueImgs.slice(0, 4).map(src => `
+          <button type="button" onclick="document.getElementById('uiMainImage').src='${esc(src)}'" class="aspect-square rounded-xl overflow-hidden border border-white/15 hover:border-white bg-zinc-950 transition">
+            <img src="${esc(src)}" alt="L2M View" class="w-full h-full object-cover" />
+          </button>
+        `).join("");
+        thumbsContainer.classList.remove("hidden");
+      } else {
+        thumbsContainer.innerHTML = "";
+        thumbsContainer.classList.add("hidden");
+      }
+
+      // 4 Specs Cards
+      document.getElementById("uiSpecsTitle").textContent = L2M_CONFIG.specsTitle;
+      document.getElementById("uiSpecsGrid").innerHTML = L2M_CONFIG.specs.map(item => `
+        <div class="spec-card rounded-3xl p-6 sm:p-8 flex flex-col justify-between space-y-4">
+          <div class="space-y-3">
+            <span class="inline-block font-display text-xs font-bold tracking-wider text-zinc-300 bg-white/5 border border-white/10 px-3 py-1 rounded-full">
+              ${esc(item.tag)}
+            </span>
+            <h3 class="text-xl sm:text-2xl font-black text-white leading-snug">
+              ${esc(item.title)}
+            </h3>
+            <p class="text-sm sm:text-base text-zinc-300 leading-relaxed">
+              ${esc(item.desc)}
+            </p>
+          </div>
+          <div class="pt-2 flex items-center gap-2 text-[11px] font-display text-zinc-500 uppercase tracking-widest">
+            <span class="w-6 h-[1px] bg-white/20"></span>
+            <span>L2M SPECIFICATION</span>
+          </div>
+        </div>
+      `).join("");
+
+      populateWilayasDropdown();
+      recalculateSummary();
+    }
+
+    function populateWilayasDropdown() {
+      const sel = document.getElementById("orderWilaya");
+      const prev = sel.value || "19";
+      sel.innerHTML = L2M_CONFIG.wilayas.map(w =>
+        `<option value="${w.code}" ${w.code === prev ? "selected" : ""}>${w.code} - ${w.name}</option>`
+      ).join("");
+      onWilayaChanged(false);
+    }
+
+    function onWilayaChanged(resetCommune = true) {
+      const code = document.getElementById("orderWilaya").value;
+      const wObj = L2M_CONFIG.wilayas.find(w => w.code === code) || L2M_CONFIG.wilayas[18];
+      const communeSel = document.getElementById("orderCommuneSelect");
+      const customInput = document.getElementById("orderCustomCommune");
+
+      const list = Array.isArray(wObj.communes) && wObj.communes.length ? wObj.communes : [wObj.name];
+      communeSel.innerHTML = list.map(c => {
+        const freeTag = (code === "19" && c === "سطيف") ? " (توصيل مجاني 0 دج)" : "";
+        return `<option value="${esc(c)}">${esc(c)}${freeTag}</option>`;
+      }).join("") + `<option value="__OTHER__">بلدية أخرى (اكتب الاسم)...</option>`;
+
+      if (resetCommune) {
+        customInput.value = "";
+        customInput.classList.add("hidden");
+        customInput.required = false;
+      }
+      recalculateSummary();
+    }
+
+    function onCommuneSelectChanged() {
+      const val = document.getElementById("orderCommuneSelect").value;
+      const customInput = document.getElementById("orderCustomCommune");
+      if (val === "__OTHER__") {
+        customInput.classList.remove("hidden");
+        customInput.required = true;
+        customInput.focus();
+      } else {
+        customInput.classList.add("hidden");
+        customInput.required = false;
+      }
+      recalculateSummary();
+    }
+
+    function getSelectedCommuneName() {
+      const val = document.getElementById("orderCommuneSelect").value;
+      if (val === "__OTHER__") {
+        return document.getElementById("orderCustomCommune").value.trim();
+      }
+      return val;
+    }
+
+    function selectSize(size) {
+      document.getElementById("orderSize").value = size;
+      document.querySelectorAll(".size-btn").forEach(btn => {
+        if (btn.dataset.size === size) {
+          btn.className = "size-btn py-3 rounded-xl border border-white bg-white text-black font-display font-bold transition";
+        } else {
+          btn.className = "size-btn py-3 rounded-xl border border-white/15 bg-white/5 text-white font-display font-bold hover:border-white transition";
+        }
+      });
+    }
+
+    function selectDeliveryMode(mode) {
+      document.getElementById("orderDeliveryMode").value = mode;
+      const homeBtn = document.getElementById("btnModeHome");
+      const deskBtn = document.getElementById("btnModeDesk");
+      if (mode === "home") {
+        homeBtn.className = "py-3 px-3 rounded-xl border border-white bg-white text-black font-bold text-xs sm:text-sm transition";
+        deskBtn.className = "py-3 px-3 rounded-xl border border-white/15 bg-white/5 text-white font-bold text-xs sm:text-sm hover:border-white transition";
+      } else {
+        deskBtn.className = "py-3 px-3 rounded-xl border border-white bg-white text-black font-bold text-xs sm:text-sm transition";
+        homeBtn.className = "py-3 px-3 rounded-xl border border-white/15 bg-white/5 text-white font-bold text-xs sm:text-sm hover:border-white transition";
+      }
+      recalculateSummary();
+    }
+
+    function adjustQty(delta) {
+      const inp = document.getElementById("orderQty");
+      let val = parseInt(inp.value || "1", 10) + delta;
+      if (val < 1) val = 1;
+      if (val > 10) val = 10;
+      inp.value = val;
+      recalculateSummary();
+    }
+
+    function getShippingCost() {
+      const code = document.getElementById("orderWilaya").value;
+      const commune = getSelectedCommuneName();
+      const mode = document.getElementById("orderDeliveryMode").value;
+
+      if (code === "19" && (commune === "سطيف" || commune.toLowerCase() === "setif" || commune.toLowerCase() === "sétif")) {
+        return 0;
+      }
+      const wObj = L2M_CONFIG.wilayas.find(w => w.code === code) || L2M_CONFIG.wilayas[18];
+      return mode === "desk" ? Number(wObj.desk) : Number(wObj.home);
+    }
+
+    function recalculateSummary() {
+      const qty = parseInt(document.getElementById("orderQty").value || "1", 10);
+      const unit = Number(L2M_CONFIG.price || 4900);
+      const sub = qty * unit;
+      const ship = getShippingCost();
+      const total = sub + ship;
+      const mode = document.getElementById("orderDeliveryMode").value;
+
+      document.getElementById("sumQty").textContent = qty;
+      document.getElementById("sumUnit").textContent = fmtDZD(unit);
+      document.getElementById("sumSubtotal").textContent = fmtDZD(sub);
+      document.getElementById("sumModeLabel").textContent = mode === "home" ? "للمنزل" : "للمكتب";
+
+      const shipEl = document.getElementById("sumShipping");
+      const badgeEl = document.getElementById("setifFreeNotice");
+      if (ship === 0) {
+        shipEl.textContent = "مجاني (0 دج)";
+        badgeEl.classList.remove("hidden");
+      } else {
+        shipEl.textContent = fmtDZD(ship);
+        badgeEl.classList.add("hidden");
+      }
+      document.getElementById("sumTotal").textContent = fmtDZD(total);
+    }
+
+    // STEP 1: Open Double-Confirmation Modal when clicking "اطلب الآن"
+    function openOrderConfirmationModal(e) {
+      e.preventDefault();
+      const code = document.getElementById("orderWilaya").value;
+      const wObj = L2M_CONFIG.wilayas.find(w => w.code === code);
+      const commune = getSelectedCommuneName();
+      if (!commune) {
+        alert("يرجى تحديد أو كتابة اسم البلدية.");
+        return;
+      }
+
+      const qty = parseInt(document.getElementById("orderQty").value || "1", 10);
+      const unit = Number(L2M_CONFIG.price || 4900);
+      const shipping = getShippingCost();
+      const total = (qty * unit) + shipping;
+      const modeLabel = document.getElementById("orderDeliveryMode").value === "home" ? "للمنزل" : "للمكتب (Stop Desk)";
+
+      pendingOrderPayload = {
+        date: new Date().toLocaleString("ar-DZ"),
+        product: L2M_CONFIG.heroTitle,
+        size: document.getElementById("orderSize").value,
+        quantity: qty,
+        customerName: document.getElementById("orderName").value.trim(),
+        phone: document.getElementById("orderPhone").value.trim(),
+        wilayaCode: code,
+        wilayaName: wObj ? wObj.name : code,
+        commune: commune,
+        deliveryType: modeLabel,
+        shippingCost: shipping,
+        totalPrice: total
+      };
+
+      document.getElementById("confirmDetailsBox").innerHTML = `
+        <div class="flex justify-between"><span class="text-zinc-400">الاسم الكامل:</span><strong class="text-white">${esc(pendingOrderPayload.customerName)}</strong></div>
+        <div class="flex justify-between"><span class="text-zinc-400">رقم الهاتف:</span><strong class="text-white font-display" dir="ltr">${esc(pendingOrderPayload.phone)}</strong></div>
+        <div class="flex justify-between"><span class="text-zinc-400">العنوان:</span><strong class="text-white">${esc(pendingOrderPayload.wilayaCode)} - ${esc(pendingOrderPayload.wilayaName)} (${esc(pendingOrderPayload.commune)})</strong></div>
+        <div class="flex justify-between"><span class="text-zinc-400">المقاس والكمية:</span><strong class="text-white font-display">${esc(pendingOrderPayload.size)} × ${pendingOrderPayload.quantity}</strong></div>
+        <div class="flex justify-between"><span class="text-zinc-400">نوع التوصيل:</span><strong class="text-white">${esc(pendingOrderPayload.deliveryType)} (${shipping === 0 ? "مجاني" : fmtDZD(shipping)})</strong></div>
+        <div class="border-t border-white/10 pt-2 mt-2 flex justify-between text-base"><span class="text-zinc-300 font-bold">الإجمالي للدفع عند الاستلام:</span><strong class="text-white font-display">${fmtDZD(total)}</strong></div>
+      `;
+
+      const modal = document.getElementById("orderConfirmModal");
+      modal.classList.remove("hidden");
+      modal.classList.add("flex");
+    }
+
+    function closeOrderConfirmModal() {
+      const modal = document.getElementById("orderConfirmModal");
+      modal.classList.add("hidden");
+      modal.classList.remove("flex");
+    }
+
+    // STEP 2: Finalize and Dispatch to Google Sheets / Zadar Express / Custom Webhook
+    async function finalizeAndSendOrder() {
+      if (!pendingOrderPayload) return;
+      const sendBtn = document.getElementById("btnFinalSendOrder");
+      const statusBanner = document.getElementById("orderStatusBanner");
+
+      sendBtn.disabled = true;
+      sendBtn.textContent = "جاري إرسال وتثبيت الطلبية...";
+
+      try {
+        // 1) Google Sheets
+        if (L2M_CONFIG.enableSheets && L2M_CONFIG.googleSheetUrl) {
+          await fetch(L2M_CONFIG.googleSheetUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(pendingOrderPayload)
+          });
+        }
+
+        // 2) Zadar Express
+        if (L2M_CONFIG.enableZadar && L2M_CONFIG.zadarEndpoint && L2M_CONFIG.zadarToken) {
+          await fetch(L2M_CONFIG.zadarEndpoint, {
+            method: "POST",
+            headers: {
+              "Content-Type": "application/json",
+              "Authorization": "Bearer " + L2M_CONFIG.zadarToken
+            },
+            body: JSON.stringify(pendingOrderPayload)
+          }).catch(() => {});
+        }
+
+        // 3) Custom External Webhook
+        if (L2M_CONFIG.customWebhookUrl) {
+          await fetch(L2M_CONFIG.customWebhookUrl, {
+            method: "POST",
+            mode: "no-cors",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify(pendingOrderPayload)
+          }).catch(() => {});
+        }
+
+        closeOrderConfirmModal();
+        statusBanner.className = "rounded-2xl p-4 text-sm font-bold text-center bg-white/10 border border-white/25 text-white";
+        statusBanner.textContent = `تم تأكيد طلبيتك بنجاح يا ${pendingOrderPayload.customerName}! المجموع: ${fmtDZD(pendingOrderPayload.totalPrice)}. سنتصل بك هاتفياً لتأكيد الشحن.`;
+        statusBanner.classList.remove("hidden");
+
+        document.getElementById("codOrderForm").reset();
+        selectSize("M");
+        selectDeliveryMode("home");
+        document.getElementById("orderWilaya").value = "19";
+        onWilayaChanged();
+        pendingOrderPayload = null;
+      } catch (_) {
+        closeOrderConfirmModal();
+        statusBanner.className = "rounded-2xl p-4 text-sm font-bold text-center bg-red-500/15 border border-red-500/30 text-red-300";
+        statusBanner.textContent = "حدث خطأ أثناء الإرسال، يرجى المحاولة مرة أخرى.";
+        statusBanner.classList.remove("hidden");
+      } finally {
+        sendBtn.disabled = false;
+        sendBtn.textContent = "نعم، تأكيد وإرسال الطلب";
+      }
+    }
+
+    // ================= HIDDEN ADMIN ACCESS (5 CLICKS ON l2m2026) =================
+    function handleSecretTriggerClick() {
+      secretTapCounter += 1;
+      clearTimeout(secretTapTimer);
+      secretTapTimer = setTimeout(() => { secretTapCounter = 0; }, 2200);
+      if (secretTapCounter >= 5) {
+        secretTapCounter = 0;
+        clearTimeout(secretTapTimer);
+        openAdminGate();
+      }
+    }
+
+    async function sha256Hex(str) {
+      const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(str));
+      return Array.from(new Uint8Array(buf)).map(b => b.toString(16).padStart(2, "0")).join("");
+    }
+
+    function openAdminGate() {
+      const gate = document.getElementById("adminGateModal");
+      document.getElementById("adminPinInput").value = "";
+      document.getElementById("adminPinError").classList.add("hidden");
+      gate.classList.remove("hidden");
+      gate.classList.add("flex");
+      setTimeout(() => document.getElementById("adminPinInput").focus(), 80);
+    }
+
+    function closeAdminGate() {
+      const gate = document.getElementById("adminGateModal");
+      gate.classList.add("hidden");
+      gate.classList.remove("flex");
+    }
+
+    async function verifyAdminPin() {
+      const val = document.getElementById("adminPinInput").value.trim();
+      if (!val) return;
+      const hashed = await sha256Hex(val);
+      if (hashed === L2M_CONFIG.adminPinSha256) {
+        closeAdminGate();
+        openAdminDashboard();
+      } else {
+        document.getElementById("adminPinError").classList.remove("hidden");
+      }
+    }
+
+    function openAdminDashboard() {
+      fillAdminDashboard();
+      const dash = document.getElementById("adminDashboardModal");
+      dash.classList.remove("hidden");
+      dash.classList.add("flex");
+    }
+
+    function closeAdminDashboard() {
+      const dash = document.getElementById("adminDashboardModal");
+      dash.classList.add("hidden");
+      dash.classList.remove("flex");
+    }
+
+    function switchAdminTab(tabName) {
+      document.querySelectorAll(".adm-panel").forEach(p => p.classList.add("hidden"));
+      document.getElementById("tabPanel-" + tabName).classList.remove("hidden");
+
+      document.querySelectorAll(".adm-tab").forEach(b => {
+        b.className = "adm-tab px-4 py-2.5 rounded-t-xl text-zinc-400 hover:text-white";
+      });
+      document.getElementById("tabBtn-" + tabName).className = "adm-tab px-4 py-2.5 rounded-t-xl bg-white text-black";
+    }
+
+    function handleMobilePhotoUpload(event, targetInputId) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (ev) {
+        if (ev.target && typeof ev.target.result === "string") {
+          document.getElementById(targetInputId).value = ev.target.result;
+        }
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function fillAdminDashboard() {
+      document.getElementById("admMainImgUrl").value = L2M_CONFIG.mainImage || "./hoodie1.jfif";
+      const gals = L2M_CONFIG.galleryImages || [];
+      document.getElementById("admGal0").value = gals[0] || "";
+      document.getElementById("admGal1").value = gals[1] || "";
+      document.getElementById("admGal2").value = gals[2] || "";
+      document.getElementById("admGal3").value = gals[3] || "";
+
+      document.getElementById("admTopBanner").value = L2M_CONFIG.topAnnouncement;
+      document.getElementById("admHeroTitle").value = L2M_CONFIG.heroTitle;
+      document.getElementById("admHeroSubtitle").value = L2M_CONFIG.heroSubtitle;
+      document.getElementById("admPrice").value = L2M_CONFIG.price;
+      document.getElementById("admOldPrice").value = L2M_CONFIG.oldPrice;
+
+      document.getElementById("admSpecsTitle").value = L2M_CONFIG.specsTitle;
+      document.getElementById("admSpecsEditorGrid").innerHTML = L2M_CONFIG.specs.map((sp, i) => `
+        <div class="p-4 rounded-2xl bg-black/60 border border-white/10 space-y-2.5">
+          <span class="text-xs font-bold text-zinc-400">المواصفة #${i + 1}</span>
+          <input type="text" id="admSpecTag_${i}" value="${esc(sp.tag)}" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/10 text-white text-xs" />
+          <input type="text" id="admSpecTitle_${i}" value="${esc(sp.title)}" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/10 text-white text-xs font-bold" />
+          <textarea id="admSpecDesc_${i}" rows="3" class="w-full px-3 py-2 rounded-lg bg-zinc-950 border border-white/10 text-white text-xs">${esc(sp.desc)}</textarea>
+        </div>
+      `).join("");
+
+      document.getElementById("admWilayasTable").innerHTML = L2M_CONFIG.wilayas.map((w, i) => `
+        <tr class="${w.code === '19' ? 'bg-white/5' : ''}">
+          <td class="p-2.5 font-bold text-zinc-200">${w.code} - ${w.name} ${w.code === '19' ? '<span class="text-[10px] text-zinc-400">(بلدية سطيف = 0 دج)</span>' : ''}</td>
+          <td class="p-2.5"><input type="number" id="admWHome_${i}" value="${w.home}" class="w-24 px-2.5 py-1.5 rounded-lg bg-black/80 border border-white/15 text-white font-display" /></td>
+          <td class="p-2.5"><input type="number" id="admWDesk_${i}" value="${w.desk}" class="w-24 px-2.5 py-1.5 rounded-lg bg-black/80 border border-white/15 text-white font-display" /></td>
+        </tr>
+      `).join("");
+
+      document.getElementById("admEnableSheets").checked = Boolean(L2M_CONFIG.enableSheets);
+      document.getElementById("admSheetUrl").value = L2M_CONFIG.googleSheetUrl || "";
+      document.getElementById("admEnableZadar").checked = Boolean(L2M_CONFIG.enableZadar);
+      document.getElementById("admZadarUrl").value = L2M_CONFIG.zadarEndpoint || "";
+      document.getElementById("admZadarToken").value = L2M_CONFIG.zadarToken || "";
+      document.getElementById("admCustomWebhook").value = L2M_CONFIG.customWebhookUrl || "";
+    }
+
+    function applyBulkShippingRates() {
+      const h = document.getElementById("bulkHomePrice").value.trim();
+      const d = document.getElementById("bulkDeskPrice").value.trim();
+      L2M_CONFIG.wilayas.forEach((w, i) => {
+        if (w.code === "19") return;
+        if (h !== "") document.getElementById("admWHome_" + i).value = Number(h);
+        if (d !== "") document.getElementById("admWDesk_" + i).value = Number(d);
+      });
+      alert("تم تطبيق الأسعار على جميع الولايات ما عدا سطيف.");
+    }
+
+    async function updateAdminSecretPin() {
+      const newPin = document.getElementById("admNewPin").value.trim();
+      if (!newPin || newPin.length < 4) {
+        alert("يرجى إدخال رمز سري من 4 خانات على الأقل.");
+        return;
+      }
+      L2M_CONFIG.adminPinSha256 = await sha256Hex(newPin);
+      localStorage.setItem("L2M_STORE_CONFIG_V6", JSON.stringify(L2M_CONFIG));
+      document.getElementById("admNewPin").value = "";
+      alert("تم تحديث بصمة الرمز السري (SHA-256) بنجاح!");
+    }
+
+    function collectDashboardValues() {
+      L2M_CONFIG.mainImage = document.getElementById("admMainImgUrl").value.trim() || "./hoodie1.jfif";
+      L2M_CONFIG.galleryImages = [
+        document.getElementById("admGal0").value.trim(),
+        document.getElementById("admGal1").value.trim(),
+        document.getElementById("admGal2").value.trim(),
+        document.getElementById("admGal3").value.trim()
+      ];
+      L2M_CONFIG.topAnnouncement = document.getElementById("admTopBanner").value.trim();
+      L2M_CONFIG.heroTitle = document.getElementById("admHeroTitle").value.trim();
+      L2M_CONFIG.heroSubtitle = document.getElementById("admHeroSubtitle").value.trim();
+      L2M_CONFIG.price = Number(document.getElementById("admPrice").value) || 4900;
+      L2M_CONFIG.oldPrice = Number(document.getElementById("admOldPrice").value) || 0;
+
+      L2M_CONFIG.specsTitle = document.getElementById("admSpecsTitle").value.trim();
+      L2M_CONFIG.specs = [0, 1, 2, 3].map(i => ({
+        tag: document.getElementById(`admSpecTag_${i}`).value.trim(),
+        title: document.getElementById(`admSpecTitle_${i}`).value.trim(),
+        desc: document.getElementById(`admSpecDesc_${i}`).value.trim()
+      }));
+
+      L2M_CONFIG.wilayas = L2M_CONFIG.wilayas.map((w, i) => ({
+        ...w,
+        home: Number(document.getElementById(`admWHome_${i}`).value) || 0,
+        desk: Number(document.getElementById(`admWDesk_${i}`).value) || 0
+      }));
+
+      L2M_CONFIG.enableSheets = document.getElementById("admEnableSheets").checked;
+      L2M_CONFIG.googleSheetUrl = document.getElementById("admSheetUrl").value.trim();
+      L2M_CONFIG.enableZadar = document.getElementById("admEnableZadar").checked;
+      L2M_CONFIG.zadarEndpoint = document.getElementById("admZadarUrl").value.trim();
+      L2M_CONFIG.zadarToken = document.getElementById("admZadarToken").value.trim();
+      L2M_CONFIG.customWebhookUrl = document.getElementById("admCustomWebhook").value.trim();
+    }
+
+    function saveAndApplyDashboard() {
+      collectDashboardValues();
+      localStorage.setItem("L2M_STORE_CONFIG_V6", JSON.stringify(L2M_CONFIG));
+      renderStorefront();
+      alert("تم حفظ وتطبيق الإعدادات بنجاح!");
+    }
+
+    function buildBakedIndexHtmlString() {
+      collectDashboardValues();
+      localStorage.setItem("L2M_STORE_CONFIG_V6", JSON.stringify(L2M_CONFIG));
+      renderStorefront();
+
+      const cloned = document.documentElement.cloneNode(true);
+      ["orderConfirmModal", "adminGateModal", "adminDashboardModal"].forEach(id => {
+        const node = cloned.querySelector("#" + id);
+        if (node) {
+          node.classList.add("hidden");
+          node.classList.remove("flex");
+        }
+      });
+
+      const exported = JSON.parse(JSON.stringify(L2M_CONFIG));
+      const scriptNode = cloned.querySelector("#l2m-embedded-config");
+      if (scriptNode) {
+        scriptNode.textContent = scriptNode.textContent.replace(
+          /const DEFAULT_L2M_CONFIG = \{[\s\S]*?
+    \};/,
+          `const DEFAULT_L2M_CONFIG = ${JSON.stringify(exported, null, 6)};`
+        );
+      }
+      return "<!DOCTYPE html>
+" + cloned.outerHTML;
+    }
+
+    async function copyUpdatedIndexHtml() {
+      const code = buildBakedIndexHtmlString();
+      try {
+        await navigator.clipboard.writeText(code);
+        alert("تم نسخ كود index.html المحدّث بالكامل! يمكنك لصقه مباشرة في GitHub.");
+      } catch (_) {
+        alert("تعذر النسخ التلقائي؛ استخدم زر تحميل ملف index.html الجديد.");
+      }
+    }
+
+    function downloadUpdatedIndexHtml() {
+      const code = buildBakedIndexHtmlString();
+      const blob = new Blob([code], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+    }
+
+    // Boot
+    renderStorefront();
+  </script>
+</body>
+</html>
